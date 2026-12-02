@@ -27,7 +27,9 @@ Le dices al anillo **Vocci** «Bruno, apunta que el martes hay reunión» y, un 
 
 Lo hicimos en [GadgetLab](https://gadgetlab.ai) para nuestro propio uso y esta es la versión para montarlo en casa. No es un producto oficial de Vocci.
 
-> 📺 **¿No conoces el anillo Vocci?** Lo probamos a fondo y enseñamos este puente funcionando en [nuestro canal de YouTube](https://www.youtube.com/@GadgetLabOficial).
+> 📺 **¿No conoces el anillo Vocci?** Lo probamos a fondo y enseñamos este puente funcionando en [este vídeo](https://youtu.be/TalIl9egbE8) ([el puente empieza en el 18:23](https://youtu.be/TalIl9egbE8?t=1103)).
+>
+> [![Anillo VOCCI: hablo con mis agentes de IA desde el anillo](https://img.youtube.com/vi/TalIl9egbE8/hqdefault.jpg)](https://youtu.be/TalIl9egbE8)
 
 ## 🚀 Instalarlo: copia y pega esto a tu agente
 

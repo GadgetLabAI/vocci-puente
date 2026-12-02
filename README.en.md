@@ -27,7 +27,9 @@ You tell your **Vocci** ring “Bruno, note that there is a meeting on Tuesday�
 
 We built it at [GadgetLab](https://gadgetlab.ai) for our own use, and this is the version to set up at home. It is not an official Vocci product.
 
-> 📺 **New to the Vocci ring?** We test it in depth and show this bridge working on [our YouTube channel](https://www.youtube.com/@GadgetLabOficial) (in Spanish, with English audio and subtitles).
+> 📺 **New to the Vocci ring?** We test it in depth and show this bridge working in [this video](https://youtu.be/TalIl9egbE8) (in Spanish, with English audio and subtitles; [the bridge starts at 18:23](https://youtu.be/TalIl9egbE8?t=1103)).
+>
+> [![VOCCI ring: I talk to my AI agents from the ring](https://img.youtube.com/vi/TalIl9egbE8/hqdefault.jpg)](https://youtu.be/TalIl9egbE8)
 
 *Puente* means bridge. The code, its commands and its settings are named in Spanish; this page explains each one.
 
